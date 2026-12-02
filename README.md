@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue)](LICENSE)
 
-# bc250-suite
+# console-suite
 
 **Website dedicated to the PlayStation 5 Bazzite Suite.**
 
@@ -9,6 +9,8 @@
 ## License
 
 GPL-3.0-or-later, see [LICENSE](LICENSE).
+
+The portal's sound on a controller action and PS5 PlayStation Quiz's music were made by hand in Audacity.
 
 ## Disclaimer
 
